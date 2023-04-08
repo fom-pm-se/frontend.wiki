@@ -41,7 +41,7 @@ Wenn der Benutzer auf den Login-Button klickt, wird das Formular an den Server g
 | Ein Netzwerkfehler ist aufgetreten. Bitte versuchen Sie es später erneut | Technischer Fehler (Backend ist nicht verfügbar oder falsch konfiguriert)       | Mögliche Ursachen: CORS, Routing, API |
 | Benutzername oder Passwort sind falsch                                   | Das Passwort ist Falsch oder der Benutzer ist nicht in der Datenbank hinterlegt | Mögliche Ursachen: Sonstiges          |
 
-## Umsetzung
+# Umsetzung
 
 - Das Formular mit Validierung ist in der Datei `LoginForm.vue` hinterlegt.
 - Die Wrapperdatei `Login.vue` beinhaltet das Error-Handling und die API-Konfiguration
